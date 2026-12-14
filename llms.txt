@@ -1,0 +1,15 @@
+# CIMA11 Agency
+
+> Agencia de video, fotografía y estrategia de contenido para empresas y marcas.
+
+## Información oficial
+- [Página principal](https://cima11.com/): servicios, proceso de trabajo, equipo y contacto.
+- [Portafolio](https://cima11.com/#trabajos): videos y fotografía.
+- [Cómo trabajamos](https://cima11.com/#proceso): estrategia, producción y ejecución.
+- [Contacto](https://cima11.com/#contacto): información de contacto.
+- [Información ampliada](https://cima11.com/llms-full.txt): descripción textual de la agencia.
+
+## Canales
+- [Instagram](https://www.instagram.com/cima11_agency/)
+- [TikTok](https://www.tiktok.com/@cima11_agency)
+- Correo: cima11@gmail.com
